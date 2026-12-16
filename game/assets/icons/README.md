@@ -71,32 +71,100 @@ Generated originally with Nano Banana in painterly MOBA style, cropped from 2×2
 
 ## Items
 
-### Expanded Mage Items (Nano Banana painterly sheets, 256×256 RGBA8)
+All 69 shop items use the approved [Hourglass of Stillness](hourglass_of_stillness.png) as
+their style reference. The hourglass is the original concept resized to 256×256. The remaining
+68 paintings came from five 3×4 and two 2×2 sheets made with the built-in image generator.
+Each cell was cropped separately and exported as a full-bleed 256×256 RGBA8 PNG.
 
-| File | Item | Theme |
-|---|---|---|
-| `glimmering_catalyst.png` | Glimmering Catalyst | Ruby and sapphire crystals fused by liquid golden light in a bronze claw |
-| `mirrorglass_pendant.png` | Mirrorglass Pendant | Cracked antique silver mirror pendant reflecting a glowing violet eye |
-| `frostbound_scepter.png` | Frostbound Scepter | Jagged pale-blue glacial ice scepter gripped by twisted dark iron |
-| `emberheart_censer.png` | Emberheart Censer | Hanging ornate bronze censer with a burning molten ember heart and warm smoke |
-| `hourglass_of_stillness.png` | Hourglass of Stillness | Gleaming vertical gold hourglass with luminous sand frozen in a pale halo |
-| `everflow_tear.png` | Everflow Tear | Faceted teardrop sapphire on a silver chain enclosing a swirling ocean wave |
-| `tidecallers_codex.png` | Tidecaller's Codex | Open antique spellbook rippling with flowing azure water, pearls, and gold trim |
-| `phantom_striders.png` | Phantom Striders | Dark leather mage boots dissolving into translucent royal-violet spectral ether |
+Keep one prominent silhouette against a dark wash, with selective gold and ivory highlights.
+Use the item's own magic for the brightest accent. Preserve the catalog keys below.
 
-### Expanded Arsenal — Components (Nano Banana 2×2 painterly sheets, cropped & resized to 256×256 RGBA8)
+### Mage (25)
 
-Muted atmospheric dark navy vignette backdrops, single worn objects readable at 32 px:
+`apprentice_tome.png`,
+`mana_shard.png`,
+`vital_gem.png`,
+`travelers_boots.png`,
+`novice_band.png`,
+`ember_wand.png`,
+`great_arcane_rod.png`,
+`runed_grimoire.png`,
+`scholars_journal.png`,
+`arcwalker_treads.png`,
+`stormcaller_orb.png`,
+`archmages_crown.png`,
+`voidpiercer_staff.png`,
+`glimmering_catalyst.png`,
+`mirrorglass_pendant.png`,
+`frostbound_scepter.png`,
+`emberheart_censer.png`,
+`hourglass_of_stillness.png`,
+`everflow_tear.png`,
+`tidecallers_codex.png`,
+`phantom_striders.png`,
+`sealed_cocoon.png`,
+`cometdrive_girdle.png`,
+`petrified_chrysalis.png`,
+`wiltbloom_idol.png`.
 
-- **Components (20):** `iron_shortblade.png`, `soldiers_pick.png`, `colossus_greatblade.png`, `quickstring.png`, `falcon_bow.png`, `lucky_arrowhead.png`, `leather_jerkin.png`, `ringmail_hauberk.png`, `warded_cloth.png`, `giants_heart.png`, `sealed_cocoon.png`, `leechfang.png`, `serrated_shard.png`, `cracked_warhammer.png`, `rune_etched_hilt.png`, `windrunner_quiver.png`, `hunters_barb.png`, `thornweave_vest.png`, `emberplate_belt.png`, `spellbreaker_mantle.png`.
+### Components and boots (22)
 
-### Expanded Arsenal — Boots, Marksman, Assassin, Fighter & Tank/Utility (Nano Banana 2×2 painterly sheets, styled from the 6 mage reference icons, cropped & resized to 256×256 RGBA8)
+`iron_shortblade.png`,
+`soldiers_pick.png`,
+`colossus_greatblade.png`,
+`quickstring.png`,
+`falcon_bow.png`,
+`lucky_arrowhead.png`,
+`leather_jerkin.png`,
+`ringmail_hauberk.png`,
+`warded_cloth.png`,
+`giants_heart.png`,
+`leechfang.png`,
+`serrated_shard.png`,
+`cracked_warhammer.png`,
+`rune_etched_hilt.png`,
+`windrunner_quiver.png`,
+`hunters_barb.png`,
+`thornweave_vest.png`,
+`emberplate_belt.png`,
+`spellbreaker_mantle.png`,
+`quickdraw_boots.png`,
+`warpath_greaves.png`,
+`spellward_boots.png`.
 
-- **Boots (3):** `quickdraw_boots.png`, `warpath_greaves.png`, `spellward_boots.png`.
-- **Marksman (7, teal & gold / taut strings / wind):** `zephyr_repeater.png`, `deadeyes_verdict.png`, `stormstring_longbow.png`, `souldrinker_edge.png`, `kingfang.png`, `titanpiercer_ballista.png`, `duelists_metronome.png`.
-- **Assassin (4, black steel / violet dusk / thin blades):** `nightstalker_talon.png`, `duskrunner_saber.png`, `reapers_tithe.png`, `widows_kiss.png`.
-- **Fighter (5, red leather / heavy chipped metal):** `warstriders_cleaver.png`, `bloodtide_halberd.png`, `sunderers_maul.png`, `last_oath.png`, `runeforged_saber.png`.
-- **Tank & Utility (9, stone / bronze / inner glow):** `sunheart_bulwark.png`, `briar_carapace.png`, `everheart_monolith.png`, `sentinels_vow.png`, `stoneward_aegis.png`, `nullstone_shroud.png`, `cometdrive_girdle.png`, `petrified_chrysalis.png`, `wiltbloom_idol.png`.
+### Marksman (7)
+
+`zephyr_repeater.png`,
+`deadeyes_verdict.png`,
+`stormstring_longbow.png`,
+`souldrinker_edge.png`,
+`kingfang.png`,
+`titanpiercer_ballista.png`,
+`duelists_metronome.png`.
+
+### Assassin (4)
+
+`nightstalker_talon.png`,
+`duskrunner_saber.png`,
+`reapers_tithe.png`,
+`widows_kiss.png`.
+
+### Fighter (5)
+
+`warstriders_cleaver.png`,
+`bloodtide_halberd.png`,
+`sunderers_maul.png`,
+`last_oath.png`,
+`runeforged_saber.png`.
+
+### Tank (6)
+
+`sunheart_bulwark.png`,
+`briar_carapace.png`,
+`everheart_monolith.png`,
+`sentinels_vow.png`,
+`stoneward_aegis.png`,
+`nullstone_shroud.png`.
 
 ## Shop & Stat UI Glyphs
 

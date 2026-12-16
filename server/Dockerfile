@@ -4,5 +4,5 @@ WORKDIR /app
 COPY moba /app/moba
 COPY assets /app/assets
 RUN chmod +x /app/moba
-ENV RUST_LOG=warn,moba=info
+ENV RUST_LOG=warn,Aether_Online=info
 CMD ["/app/moba", "--server"]
